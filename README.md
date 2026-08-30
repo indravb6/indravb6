@@ -1,16 +1,57 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**indravb6/indravb6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Indra
 
-Here are some ideas to get you started:
+### Software engineer who likes to build.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Software engineer at **Samsung R&D Institute Indonesia** 🇮🇩
+
+I enjoy building software, learning how things work,
+and turning random ideas into things that actually exist.
+
+<br/>
+
+<a href="https://indra-r.art">
+  <img src="https://img.shields.io/badge/🌐_My_Little_Corner-indra--r.art-7c3aed?style=for-the-badge" />
+</a>
+
+<a href="https://www.linkedin.com/in/muhammadindrar/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=java,go,python,typescript" />
+
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=spring,nestjs,django,postgres,mysql,mongodb,redis,graphql" />
+
+### Cloud & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=aws,docker,terraform,rabbitmq" />
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=angular,nextjs,react,tailwind" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🚀 Currently building things
+
+Side projects, random ideas, and occasionally something useful.
+
+<sub>Made with ☕ and a questionable amount of side projects.</sub>
+
+</div>
